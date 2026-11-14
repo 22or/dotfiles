@@ -37,7 +37,9 @@ let g:sclow_sbar_text = '▐'
 " AUTO-PAIRS
 
 let g:AutoPairsCompleteOnlyOnSpace = 1
-let g:AutoPairsSpaceCompletionRegex = '\w'
+let g:AutoPairsSpaceCompletionRegex = '\S'
+let g:AutoPairsAutoBuildSpaceWhitelist = 0
+let g:AutoPairsNextCharWhitelist = [')', ']', '}', ',', ';']
 let g:AutoPairsMapBS = 1
 
 
