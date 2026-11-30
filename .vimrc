@@ -22,8 +22,8 @@ call plug#end()
 
 " LSP LOGS
 
-let g:lsp_log_verbose = 1
-let g:lsp_log_file = expand('~/.vim/lsp.log')
+" let g:lsp_log_verbose = 1
+" let g:lsp_log_file = expand('~/.vim/lsp.log')
 
 
 
@@ -231,6 +231,7 @@ set shiftwidth=4				" number of spaces for one shift command (>>)
 set relativenumber						" enable line numbers
 set number
 let g:netrw_bufsettings = 'noma nomod nu rnu nobl nowrap ro' " netrw
+let g:netrw_clipboard = 0		" disable netrw slow clipboard save/restore (clipboard isn't being used anyway)
 set cindent						" smarter auto indenter
 filetype plugin indent on		" detects syntax rules based on filetype
 set breakindent					" Indents word-wrapped lines as much as the 'parent' line
